@@ -1,0 +1,173 @@
+{
+ "it-IT": {
+  "label": "Italiano (Padrão Itália / UE)",
+  "sections": {
+   "experience": [
+    "esperienza",
+    "esperienze lavorative",
+    "carriera",
+    "lavoro"
+   ],
+   "education": [
+    "istruzione",
+    "formazione",
+    "laurea",
+    "diploma",
+    "corsi"
+   ],
+   "skills": [
+    "competenze",
+    "abilità",
+    "capacità",
+    "linguaggi",
+    "tecnologie",
+    "hard skills",
+    "soft skills"
+   ],
+   "languages": [
+    "lingue",
+    "lingua",
+    "madrelingua",
+    "inglese",
+    "italiano",
+    "portoghese"
+   ]
+  },
+  "bonus_keywords": [
+   {
+    "key": "gdpr",
+    "label": "Autorização GDPR / Privacy (Art. 13 Reg. UE 2016/679 ou D.Lgs 196/2003)",
+    "terms": [
+     "gdpr",
+     "2016/679",
+     "196/2003",
+     "trattamento dei dati",
+     "privacy"
+    ]
+   },
+   {
+    "key": "patente",
+    "label": "Patente di guida (ex: Patente B / Automunito)",
+    "terms": [
+     "patente",
+     "automunito"
+    ]
+   },
+   {
+    "key": "disponibilita",
+    "label": "Disponibilidade (imediata, turnos, traslado)",
+    "terms": [
+     "disponibilità",
+     "disponibile",
+     "turni",
+     "trasferta"
+    ]
+   }
+  ],
+  "ideal_words": {
+   "min": 180,
+   "max": 850
+  }
+ },
+ "pt-BR": {
+  "label": "Português (Brasil)",
+  "sections": {
+   "experience": [
+    "experiência",
+    "experiencia",
+    "histórico profissional",
+    "carreira"
+   ],
+   "education": [
+    "formação",
+    "formacao",
+    "educação",
+    "escolaridade",
+    "cursos"
+   ],
+   "skills": [
+    "habilidades",
+    "competências",
+    "tecnologias",
+    "ferramentas",
+    "conhecimentos"
+   ],
+   "languages": [
+    "idiomas",
+    "línguas",
+    "inglês",
+    "italiano",
+    "espanhol"
+   ]
+  },
+  "bonus_keywords": [
+   {
+    "key": "cnh",
+    "label": "CNH / Categoria",
+    "terms": [
+     "cnh",
+     "habilitação",
+     "categoria b"
+    ]
+   },
+   {
+    "key": "linkedin",
+    "label": "Perfil LinkedIn / Portfólio",
+    "terms": [
+     "linkedin",
+     "github",
+     "portfólio",
+     "portfolio"
+    ]
+   }
+  ],
+  "ideal_words": {
+   "min": 150,
+   "max": 800
+  }
+ },
+ "en-US": {
+  "label": "English (International)",
+  "sections": {
+   "experience": [
+    "experience",
+    "work history",
+    "employment",
+    "career"
+   ],
+   "education": [
+    "education",
+    "academic",
+    "degree",
+    "certifications"
+   ],
+   "skills": [
+    "skills",
+    "technologies",
+    "stack",
+    "competencies"
+   ],
+   "languages": [
+    "languages",
+    "english",
+    "italian",
+    "portuguese"
+   ]
+  },
+  "bonus_keywords": [
+   {
+    "key": "linkedin",
+    "label": "LinkedIn / GitHub URL",
+    "terms": [
+     "linkedin",
+     "github",
+     "portfolio"
+    ]
+   }
+  ],
+  "ideal_words": {
+   "min": 150,
+   "max": 800
+  }
+ }
+}
