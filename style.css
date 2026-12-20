@@ -1,0 +1,263 @@
+:root {
+ --bg: #f4f6f9;
+ --surface: #ffffff;
+ --text: #1e293b;
+ --muted: #64748b;
+ --primary: #2563eb;
+ --primary-hover: #1d4ed8;
+ --border: #e2e8f0;
+ --ok: #16a34a;
+ --warn: #d97706;
+ --err: #dc2626;
+}
+
+* {
+ box-sizing: border-box;
+}
+
+body {
+ margin: 0;
+ font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+ background: var(--bg);
+ color: var(--text);
+ line-height: 1.5;
+}
+
+.container {
+ max-width: 900px;
+ margin: 2rem auto;
+ padding: 0 1rem;
+}
+
+header {
+ margin-bottom: 1.5rem;
+}
+
+header h1 {
+ margin: 0 0 0.25rem;
+ font-size: 1.75rem;
+}
+
+header p {
+ margin: 0;
+ color: var(--muted);
+}
+
+.badge {
+ font-size: 0.75rem;
+ background: #dbeafe;
+ color: var(--primary);
+ padding: 0.2rem 0.55rem;
+ border-radius: 999px;
+ vertical-align: middle;
+}
+
+.card {
+ background: var(--surface);
+ border: 1px solid var(--border);
+ border-radius: 10px;
+ padding: 1.5rem;
+ margin-bottom: 1.5rem;
+ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.form-row {
+ margin-bottom: 1rem;
+}
+
+label {
+ display: block;
+ font-weight: 600;
+ margin-bottom: 0.4rem;
+}
+
+select,
+textarea {
+ width: 100%;
+ border: 1px solid var(--border);
+ border-radius: 6px;
+ padding: 0.7rem;
+ font-size: 0.95rem;
+ font-family: inherit;
+}
+
+textarea {
+ resize: vertical;
+ font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.actions {
+ display: flex;
+ gap: 0.75rem;
+}
+
+button {
+ background: var(--primary);
+ color: #fff;
+ border: none;
+ border-radius: 6px;
+ padding: 0.65rem 1.25rem;
+ font-size: 0.95rem;
+ font-weight: 600;
+ cursor: pointer;
+}
+
+button:hover {
+ background: var(--primary-hover);
+}
+
+button.secondary {
+ background: #e2e8f0;
+ color: var(--text);
+}
+
+button.secondary:hover {
+ background: #cbd5e1;
+}
+
+.hidden {
+ display: none;
+}
+
+.score-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ border-bottom: 1px solid var(--border);
+ padding-bottom: 1rem;
+ margin-bottom: 1rem;
+}
+
+.score-header h2 {
+ margin: 0;
+}
+
+.score-header p {
+ margin: 0.25rem 0 0;
+ color: var(--muted);
+}
+
+.score-box {
+ background: #eff6ff;
+ border: 2px solid var(--primary);
+ border-radius: 8px;
+ padding: 0.5rem 1rem;
+ text-align: center;
+ min-width: 90px;
+}
+
+#scoreValue {
+ font-size: 1.8rem;
+ font-weight: 700;
+ color: var(--primary);
+}
+
+.grid-results {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+ gap: 1.5rem;
+ margin-bottom: 1rem;
+}
+
+.block {
+ margin-top: 1rem;
+}
+
+.status-list,
+.rec-list {
+ list-style: none;
+ padding: 0;
+ margin: 0.5rem 0 0;
+}
+
+.status-list li,
+.rec-list li {
+ padding: 0.35rem 0;
+ border-bottom: 1px dashed var(--border);
+ font-size: 0.92rem;
+}
+
+.ok {
+ color: var(--ok);
+ font-weight: 600;
+}
+
+.missing {
+ color: var(--err);
+ font-weight: 600;
+}
+
+.json-preview {
+ margin-top: 1.25rem;
+ border-top: 1px solid var(--border);
+ padding-top: 0.75rem;
+}
+
+.json-preview summary {
+ cursor: pointer;
+ font-weight: 600;
+ color: var(--primary);
+}
+
+pre {
+ background: #0f172a;
+ color: #e2e8f0;
+ padding: 1rem;
+ border-radius: 6px;
+ overflow-x: auto;
+ font-size: 0.85rem;
+}
+
+
+.optional-panel {
+ border: 1px solid var(--border);
+ border-radius: 6px;
+ padding: 0.65rem 0.9rem;
+ margin-bottom: 1rem;
+ background: #f8fafc;
+}
+
+.optional-panel summary {
+ cursor: pointer;
+ font-weight: 600;
+ color: var(--primary);
+ font-size: 0.95rem;
+}
+
+.optional-content {
+ margin-top: 0.75rem;
+}
+
+.checkbox-label {
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ font-weight: 500;
+ margin-bottom: 0.6rem;
+ cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+ width: auto;
+ cursor: pointer;
+}
+
+textarea:disabled {
+ background: #e2e8f0;
+ cursor: not-allowed;
+}
+
+.match-badge {
+ display: inline-block;
+ background: #dbeafe;
+ color: var(--primary);
+ padding: 0.15rem 0.55rem;
+ border-radius: 999px;
+ font-size: 0.95rem;
+}
+
+.match-subtitle {
+ margin: 0.25rem 0 0.75rem;
+ font-size: 0.9rem;
+ color: var(--muted);
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validador ATS - MVP (Fase 1)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Validador ATS <span class="badge">MVP Fase 1</span></h1>
+      <p>Cole o conteúdo do currículo (texto puro ou HTML) para validar a estrutura e compatibilidade com sistemas ATS.</p>
+    </header>
+
+    <section class="card">
+      <div class="form-row">
+        <label for="profileSelect">Perfil / Idioma Alvo:</label>
+        <select id="profileSelect">
+          <option value="it-IT">Carregando perfis...</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="cvInput">Conteúdo do Currículo (Texto ou HTML):</label>
+        <textarea id="cvInput" rows="12" placeholder="Cole aqui o texto do seu currículo (ou o código HTML)..."></textarea>
+      </div>
+
+      <details class="optional-panel">
+        <summary>Comparar com uma vaga específica (opcional)</summary>
+        <div class="optional-content">
+          <label class="checkbox-label" for="enableJobMatch">
+            <input type="checkbox" id="enableJobMatch">
+            <span>Ativar comparação de palavras-chave com a descrição da vaga</span>
+          </label>
+          <textarea id="jobInput" rows="6" placeholder="Cole aqui a descrição da vaga (requisitos, tecnologias, idioma...)" disabled></textarea>
+        </div>
+      </details>
+
+      <div class="actions">
+        <button id="analyzeBtn" type="button">Analisar Currículo</button>
+        <button id="clearBtn" type="button" class="secondary">Limpar</button>
+      </div>
+    </section>
+
+    <section id="resultSection" class="card hidden" aria-live="polite">
+      <div class="score-header">
+        <div>
+          <h2>Parecer ATS</h2>
+          <p id="summaryText"></p>
+        </div>
+        <div class="score-box">
+          <span id="scoreValue">0</span>
+          <small>/ 100</small>
+        </div>
+      </div>
+
+      <div class="grid-results">
+        <div>
+          <h3>Contatos Detectados</h3>
+          <ul id="contactsList" class="status-list"></ul>
+        </div>
+        <div>
+          <h3>Seções Estruturais</h3>
+          <ul id="sectionsList" class="status-list"></ul>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Diferenciais do Perfil Alvo</h3>
+        <ul id="bonusList" class="status-list"></ul>
+      </div>
+
+      <div id="jobMatchBlock" class="block hidden">
+        <h3>Match com a Vaga: <span id="jobMatchScore" class="match-badge">0%</span></h3>
+        <p class="match-subtitle">Palavras-chave encontradas no currículo vs. ausentes:</p>
+        <div class="grid-results">
+          <div>
+            <strong>Encontradas</strong>
+            <ul id="matchedKeywordsList" class="status-list"></ul>
+          </div>
+          <div>
+            <strong>Ausentes (considere incluir)</strong>
+            <ul id="missingKeywordsList" class="status-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Recomendações</h3>
+        <ul id="recommendationsList" class="rec-list"></ul>
+      </div>
+
+      <details class="json-preview">
+        <summary>Ver saída JSON estruturada (pronta para API / IA)</summary>
+        <pre id="jsonOutput"></pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
